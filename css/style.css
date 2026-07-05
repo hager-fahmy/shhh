@@ -1,0 +1,550 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+header{
+    background-color: #f0f0f0;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+}
+
+.logo{
+    text-decoration: none;
+    color: #3a6cf4;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.8em;
+    font-style: italic;
+}
+
+.navigation a{
+    color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-left: 30px;
+}
+
+.navigation a:hover{
+    color: #601cfc;
+}
+
+section{
+    padding: 100px 150px;
+}
+
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(../img/main-photo.jpg) no-repeat;
+    background-size: cover;
+    background-position: center 12%;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(75, 74, 74, 0.2), rgba(0,0,0,0));
+  z-index: 1;
+  pointer-events: none;
+}
+
+.main h2{
+    color: #fff;
+    font-size: 1.4em;
+    font-weight: 500;
+    padding-top: 200px;
+}
+
+.main h3{
+    color: #f0f0f0;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.main-btn{
+    color: #fff;
+    background-color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.9375em 2.1875em;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    margin-top: 30px;
+    transition: 0.7s ease;
+}
+
+.main-btn:hover{
+    background-color: #0a49f6;
+    transform: scale(1.1);
+}
+
+.social-icons a{
+    color: #fff;
+    font-size: 1.7em;
+    padding-right: 30px;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    color: #3a6cf4;
+    font-size: 2.2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.card{
+    background-color: #fff;
+    width: 21.25em;
+    box-shadow: 0 5px 25px rgba(1, 1, 1, 15%);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: 0.7s ease;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+.info{
+    text-align: center;
+}
+
+.info h3{
+    color: #3a6cf4;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin: 10px;
+}
+
+.info p{
+    transition: 0.7s ease;
+    border-radius: 15px;
+}
+
+.info p:hover{
+    background-color:#c5bdbd;
+    transform: scale(1);
+}
+
+.Projects{
+    background-color: #000016;
+}
+
+.Projects .content{
+    margin-top: 30px;
+}
+
+.project-card{
+    background-color: #fff;
+    border: 1px solid #1a1955;
+    min-height: 8em;
+    width: 10em;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 20px;
+    transition: 0.7s ease;
+    background: url(../img/project.jpg) no-repeat;
+    background-size: cover;
+    background-position:center;
+    position: relative;
+}
+
+.project-card:hover{
+    transform: scale(1.1);
+}
+
+.project-info{
+    padding: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+}
+
+.more-details{
+    text-decoration: none;
+    color: #3a6cf4;
+    display: flex;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.view{
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    border-radius: 15px;
+    background-color: #9da8c5;
+    padding: 6px 0;
+}
+
+.icon{
+    color: #3a6cf4;
+    font-size: 4em;
+    text-align: center;
+}
+
+.contact .card{
+    min-height: 12em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact .info{
+    word-break: break-word;
+}
+
+a{
+    text-decoration: none;
+}
+
+.footer{
+    background-color: #000016;
+    color: #fff;
+    padding: 2em;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-title{
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.footer-title span{
+    color: #3a6cf4;
+}
+
+.footer .social-icons a{
+    font-size: 1.3em;
+    padding: 0 12px 0 0;
+}
+
+.back-to-top{
+    position: fixed;
+    bottom: 130px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #3a6cf4;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.3em;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: 0.4s ease;
+    z-index: 998;
+}
+
+.back-to-top.show{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover{
+    background-color: #0a49f6;
+    transform: translateY(-5px);
+}
+
+
+@media (max-width:1023px){
+    header{
+        padding: 12px 20px;
+    }
+    .navigation a{
+        padding-left: 10px;
+        font-size: 1em;
+    }
+    .title{
+        font-size: 1.8em;
+    }
+    section{
+        padding: 80px 20px ;
+    }
+    .main h2{
+        font-size: 1.2em;
+        padding-top: 140px;
+    }
+    .main h3{
+        font-size: 1.6em;
+    }
+    .content{
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero-content{
+        max-width: 100%;
+        padding: 20px;
+    }
+    .card{
+        width: 100%;
+        max-width: 21.25em;
+    }
+    .main{
+        background-attachment: scroll;
+    }
+
+    #contact .content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        width: 100%;
+    }
+
+    #projects .content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        width: 100%;
+        --half-card: 80px;
+    }
+
+    #contact .content::before{
+        content: "";
+        position: absolute;
+        left:  95px;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background-color: rgba(209, 208, 208, 40%);
+        transform: translateX(-50%);
+        z-index: 0;
+    }
+
+    #projects .content::before{
+        content: "";
+        position: absolute;
+        left: calc(50% - var(--half-card) - 42px);
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background-color: rgba(209, 208, 208, 5%);
+        transform: translateX(-50%);
+        z-index: 0;
+    }
+
+    #contact .card{
+        position: relative;
+        z-index: 1;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    #projects .project-card{
+        position: relative;
+        z-index: 1;
+        margin-left: 0;
+        overflow: visible;
+    }
+
+    #contact .card::before{
+        content: "";
+        position: absolute;
+        left: -50px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background-color: rgba(209, 208, 208, 45%);
+        z-index: 2;
+    }
+
+    #projects .project-card::before{
+        content: "";
+        position: absolute;
+        left: -55px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background-color: rgba(209, 208, 208, 5.5%);
+        z-index: 2;
+    }
+}
+
+@media (max-width:767px){
+    header{
+        padding: 10px 15px;
+    }
+    .logo{
+        font-size: 1.4em;
+    }
+    .navigation a{
+        font-size: 0.85em;
+        padding-left: 8px;
+    }
+    section{
+        padding: 70px 15px;
+    }
+    .main h2{
+        font-size: 1em;
+        padding-top: 100px;
+    }
+    .main h3{
+        font-size: 1.4em;
+    }
+    .main-btn{
+        font-size: 1em;
+        padding: 0.8em 1.6em;
+    }
+    .hero-content{
+        padding: 16px;
+        border-radius: 10px;
+    }
+    .social-icons a{
+        font-size: 1.4em;
+        padding-right: 20px;
+    }
+    .title{
+        font-size: 1.5em;
+    }
+    .card{
+        padding: 18px;
+        margin: 10px;
+    }
+    .contact .card{
+        min-height: 10em;
+    }
+    .project-card{
+        width: 8.5em;
+        min-height: 7em;
+        margin: 10px;
+    }
+    #projects .content{
+        --half-card: 68px;
+    }
+    .footer{
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
+@media (max-width:480px){
+    body{
+        font-size: 14px;
+    }
+    header{
+        padding: 8px 10px;
+    }
+    .logo{
+        font-size: 1.2em;
+    }
+    .navigation a{
+        font-size: 0.75em;
+        padding-left: 6px;
+    }
+    section{
+        padding: 60px 12px;
+    }
+    .main h2{
+        font-size: 0.9em;
+        padding-top: 395px;
+    }
+    .main h3{
+        font-size: 1.1em;
+    }
+    .main-btn{
+        font-size: 0.9em;
+        padding: 0.7em 1.4em;
+    }
+    .social-icons a{
+        font-size: 1.2em;
+        padding-right: 15px;
+    }
+    .title{
+        font-size: 1.3em;
+    }
+    .card{
+        width: 100%;
+    }
+    .project-card{
+        width: 7.5em;
+        min-height: 6em;
+        margin: 8px;
+    }
+    #projects .content{
+        --half-card: 60px;
+    }
+    .icon{
+        font-size: 3em;
+    }
+    #contact .card::before{
+        content: "";
+        position: absolute;
+        left: -39px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background-color: rgba(209, 208, 208, 45%);
+        z-index: 2;
+    }
+}
+
+@media (max-width:340px){
+    body{
+        font-size: 12px;
+    }
+    .navigation a{
+        padding-left: 4px;
+        font-size: 0.65em;
+    }
+    .main h3{
+        font-size: 0.95em;
+    }
+    .project-card{
+        width: 6.5em;
+        min-height: 5.5em;
+    }
+    #projects .content{
+        --half-card: 52px;
+    }
+}
